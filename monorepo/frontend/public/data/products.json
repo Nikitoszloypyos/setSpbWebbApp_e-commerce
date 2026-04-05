@@ -1,0 +1,60 @@
+{
+    "updatedAt": "2026-03-26T12:00:00Z",
+    "categories": [
+        {
+            "id": "cat_1",
+            "parentId": null,
+            "name": "Электросамокаты",
+            "slug": "elektrosamokaty",
+            "seo": {
+                "title": "Купить электросамокаты в Москве",
+                "description": "Большой выбор электросамокатов по выгодным ценам."
+            }
+        }
+    ],
+    "products": [
+        {
+            "id": "prod_1",
+            "sku": "HLT-RS01",
+            "name": "Электросамокат Halten RS-01",
+            "price": 45000,
+            "oldPrice": 49900,
+            "brand": "Halten",
+            "categoryId": "cat_1",
+            "description": "<p>Отличный городской самокат с запасом хода 40 км.</p>",
+            "mainImage": "/images/products/prod_1_main.webp",
+            "images": [],
+            "attributes": [
+                { "name": "Макс. скорость", "value": "45 км/ч" },
+                { "name": "Вес", "value": "18 кг" }
+            ],
+            "seo": {
+                "title": "Электросамокат Halten RS-01 - Купить",
+                "description": "Halten RS-01 в наличии. Быстрая доставка.",
+                "h1": "Halten RS-01",
+                "slug": "elektrosamokat-halten-rs-01"
+            }
+        },
+        {
+            "id": "prod_2",
+            "sku": "XMI-M365",
+            "name": "Электросамокат Xiaomi Mi 3",
+            "price": 35000,
+            "brand": "Xiaomi",
+            "categoryId": "cat_1",
+            "description": "<p>Легкий и надежный самокат на каждый день.</p>",
+            "mainImage": "/images/products/prod_2_main.webp",
+            "images": [],
+            "attributes": [
+                { "name": "Макс. скорость", "value": "25 км/ч" },
+                { "name": "Вес", "value": "13 кг" }
+            ],
+            "seo": {
+                "title": "Xiaomi Mi 3 - Купить выгодно",
+                "description": "Легкий городской самокат Xiaomi.",
+                "h1": "Xiaomi Mi 3",
+                "slug": "elektrosamokat-xiaomi-mi-3"
+            }
+        }
+    ]
+}
