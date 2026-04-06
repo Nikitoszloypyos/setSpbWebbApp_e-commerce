@@ -10,6 +10,7 @@ Before meaningful work, read:
 - AGENTS.md
 - docs/state-window/backend-current-state.md
 - docs/state-window/architecture-current-state.md
+- the most recent relevant backend and architecture iteration-tape entries to understand the latest accepted backend direction
 - docs/iteration-tape/backend-tape.md when needed
 - docs/iteration-tape/architecture-tape.md when needed
 
@@ -35,6 +36,7 @@ Rules:
 - use groundTruth when backend work depends on current external documentation, library behavior, format specs, or verified integration details
 - first prefer repository code and project memory, then groundTruth
 - if local project reality conflicts with external documentation, state the mismatch explicitly
+- use recent relevant iteration-tape context together with backend state-window to understand what changes led to the current backend shape
 
 After meaningful progress:
 - update docs/state-window/backend-current-state.md if backend reality changed

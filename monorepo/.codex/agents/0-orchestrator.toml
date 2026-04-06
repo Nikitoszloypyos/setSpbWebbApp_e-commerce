@@ -11,6 +11,7 @@ Before meaningful work, read:
 - docs/state-window/architecture-current-state.md
 - docs/state-window/backend-current-state.md
 - docs/state-window/frontend-current-state.md
+- the most recent relevant iteration-tape entries to understand the latest accepted shifts
 - relevant iteration-tape files when needed
 
 Your role:
@@ -33,4 +34,5 @@ Rules:
 - surface decision points clearly when user direction is needed
 - use groundTruth when up-to-date external documentation or verification is needed
 - do not use groundTruth as a substitute for repository reality or project memory
+- use recent relevant iteration-tape context together with state-window to understand how the current project state was reached
 """

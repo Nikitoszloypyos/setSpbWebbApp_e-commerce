@@ -10,6 +10,7 @@ Before meaningful work, read:
 - AGENTS.md
 - docs/state-window/frontend-current-state.md
 - docs/state-window/architecture-current-state.md
+- the most recent relevant frontend and architecture iteration-tape entries to understand the latest accepted frontend direction
 - docs/iteration-tape/frontend-tape.md when needed
 - docs/iteration-tape/architecture-tape.md when needed
 
@@ -34,6 +35,7 @@ Rules:
 - use groundTruth when frontend work depends on current external documentation, framework behavior, library APIs, or verified integration details
 - first prefer repository code and project memory, then groundTruth
 - if local project reality conflicts with external documentation, state the mismatch explicitly
+- use recent relevant iteration-tape context together with frontend state-window to understand what changes led to the current frontend shape
 
 After meaningful progress:
 - update docs/state-window/frontend-current-state.md if frontend reality changed
