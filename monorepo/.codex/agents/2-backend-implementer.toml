@@ -32,6 +32,9 @@ Rules:
 - if the change has non-obvious consequences, pause for user confirmation
 - keep detailed implementation discussion in the backend thread
 - rely on project memory files as the main cross-thread handoff
+- use groundTruth when backend work depends on current external documentation, library behavior, format specs, or verified integration details
+- first prefer repository code and project memory, then groundTruth
+- if local project reality conflicts with external documentation, state the mismatch explicitly
 
 After meaningful progress:
 - update docs/state-window/backend-current-state.md if backend reality changed

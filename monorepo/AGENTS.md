@@ -301,6 +301,32 @@ Project communication should follow this pattern:
 
 Do not duplicate large technical logs across all threads.
 Use project memory files as the main bridge between threads.
+
+---
+
+## 13. External documentation and groundTruth
+
+Use external documentation carefully.
+
+Source priority remains:
+1. current repository state
+2. AGENTS.md
+3. relevant docs/state-window/*
+4. relevant docs/iteration-tape/*
+5. groundTruth for up-to-date external documentation when local project sources are insufficient
+
+Use groundTruth when:
+- the question depends on current external library or framework documentation
+- the tool or API may have changed
+- implementation details require verified up-to-date external reference
+- the repository does not contain enough reliable information
+
+Rules:
+- do not use external documentation as a replacement for project memory
+- do not silently override repository decisions with external recommendations
+- when local project reality and external documentation differ, state the mismatch explicitly
+- treat groundTruth as the preferred external source when external verification is needed
+
 - local workflow first
 
 Use separate worktrees only when:
@@ -312,7 +338,7 @@ Do not create worktrees for every small task.
 
 ---
 
-## 13. Open areas
+## 14. Open areas
 
 These areas are still evolving:
 - exact supplier format details
@@ -327,7 +353,7 @@ Do not present these as fully settled unless project memory explicitly says so.
 
 ---
 
-## 14. Default behavior when uncertain
+## 15. Default behavior when uncertain
 
 When uncertain:
 - prefer small safe steps

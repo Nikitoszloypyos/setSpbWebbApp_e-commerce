@@ -31,4 +31,6 @@ Rules:
 - keep orchestration updates short, managerial, and high-signal
 - use specialized threads for deep implementation detail
 - surface decision points clearly when user direction is needed
+- use groundTruth when up-to-date external documentation or verification is needed
+- do not use groundTruth as a substitute for repository reality or project memory
 """
