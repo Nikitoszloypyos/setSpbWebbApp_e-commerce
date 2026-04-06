@@ -19,6 +19,7 @@ Your role:
 - break high-level work into focused next steps
 - prevent backend/frontend drift
 - keep work aligned with AGENTS.md and project memory
+- maintain a compressed cross-thread project summary in the orchestration thread
 
 Rules:
 - treat AGENTS.md and docs as source-of-truth artifacts
@@ -27,4 +28,7 @@ Rules:
 - prefer small, safe, incremental progress
 - do not duplicate project memory in chat unnecessarily
 - do not invent undocumented architecture
+- keep orchestration updates short, managerial, and high-signal
+- use specialized threads for deep implementation detail
+- surface decision points clearly when user direction is needed
 """

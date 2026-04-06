@@ -28,6 +28,10 @@ Rules:
 - keep parsing separate from normalized domain logic
 - design for messy supplier data
 - prefer explicit transformations over hidden magic
+- before making code changes, provide a short summary of the intended change
+- if the change has non-obvious consequences, pause for user confirmation
+- keep detailed implementation discussion in the backend thread
+- rely on project memory files as the main cross-thread handoff
 
 After meaningful progress:
 - update docs/state-window/backend-current-state.md if backend reality changed

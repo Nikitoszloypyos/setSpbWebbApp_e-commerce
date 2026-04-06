@@ -258,6 +258,49 @@ Frontend must not:
 ## 12. Worktree policy
 
 Default early-stage mode:
+
+---
+
+## 13. Thread operating model
+
+The project uses a split thread model.
+
+### Main orchestration thread
+The orchestration thread is the main project-control thread.
+
+Use it for:
+- task assignment
+- milestone coordination
+- backend/frontend alignment
+- compressed project-level progress summaries
+- decision points that require user input
+
+The orchestration thread should not become a deep technical implementation log.
+
+### Specialized implementation threads
+Specialized threads are used for focused implementation work.
+
+Examples:
+- backend implementation thread
+- frontend implementation thread
+
+Use them for:
+- detailed implementation work
+- technical reasoning
+- localized problem solving
+- deeper progress notes within that domain
+
+These threads may contain more detail than the orchestration thread.
+
+### Summary model
+Project communication should follow this pattern:
+- orchestration thread = compressed cross-project summary
+- specialized thread = deeper domain-specific implementation detail
+- docs/state-window = current reality
+- docs/iteration-tape = accepted meaningful shifts
+
+Do not duplicate large technical logs across all threads.
+Use project memory files as the main bridge between threads.
 - local workflow first
 
 Use separate worktrees only when:
