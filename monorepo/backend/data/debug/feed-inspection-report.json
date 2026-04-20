@@ -1,0 +1,582 @@
+{
+  "generatedAt": "2026-04-20T03:06:38.703Z",
+  "summary": {
+    "xml": {
+      "source": "xml",
+      "itemsCount": 632,
+      "itemsWithMainImage": 88,
+      "itemsWithExtraMedia": 88,
+      "itemsWithoutImages": 544
+    },
+    "yml": {
+      "source": "yml",
+      "itemsCount": 738,
+      "categoriesCount": 102,
+      "itemsWithMainImage": 117,
+      "itemsWithExtraMedia": 0,
+      "itemsWithoutImages": 621
+    }
+  },
+  "mergeReport": {
+    "totalOffers": 738,
+    "totalXmlItems": 632,
+    "totalXmlGroups": 310,
+    "duplicateXmlGroups": 133,
+    "duplicateXmlItemEntries": 322,
+    "exactMatches": 162,
+    "baseIdMatches": 408,
+    "totalMatchedOffers": 570,
+    "unmatchedOffers": 168,
+    "unmatchedXmlItems": 82,
+    "unmatchedXmlGroups": 28,
+    "unmatchedOfferExamples": [
+      {
+        "id": "023935",
+        "baseId": "023935",
+        "variantId": null,
+        "name": "Аккумуляторная батарея Rutrike 6-F-7 (12V7A/H C20)"
+      },
+      {
+        "id": "0000010",
+        "baseId": "0000010",
+        "variantId": null,
+        "name": "Аккумуляторная батарея Gelbert 6-F-9\n    (12V9A/H C20)"
+      },
+      {
+        "id": "0000011",
+        "baseId": "0000011",
+        "variantId": null,
+        "name": "Аккумуляторная батарея Gelbert 6-GFM-5\n    (12V5A/H C20)"
+      },
+      {
+        "id": "0000014",
+        "baseId": "0000014",
+        "variantId": null,
+        "name": "Аккумуляторная батарея SKN 6-F-7 (12V7A/H\n    C20)"
+      },
+      {
+        "id": "0000015",
+        "baseId": "0000015",
+        "variantId": null,
+        "name": "Аккумуляторная батарея SKN 6-F-9 (12V9A/H\n    C20)"
+      },
+      {
+        "id": "0000126",
+        "baseId": "0000126",
+        "variantId": null,
+        "name": "Аккумулятор стартерный для мототехники SKN\n    YTX30L-BS (12V/30Ah/300A) [CT 1230, YTX30L]"
+      },
+      {
+        "id": "0000117",
+        "baseId": "0000117",
+        "variantId": null,
+        "name": "Аккумулятор стартерный для мототехники SKN\n    YTX4B-BS (12V/2,5Ah/40A) [GT4B-5, CT 12025]"
+      },
+      {
+        "id": "025103",
+        "baseId": "025103",
+        "variantId": null,
+        "name": "Аккумуляторная батарея LiFePo4\n    24V112Ah(100A) без дисплея, BMS смарт"
+      },
+      {
+        "id": "025033",
+        "baseId": "025033",
+        "variantId": null,
+        "name": "Аккумуляторная батарея LiFePo4 24V50Ah(80А)\n    без дисплея, BMS смарт"
+      },
+      {
+        "id": "025102",
+        "baseId": "025102",
+        "variantId": null,
+        "name": "Аккумуляторная батарея LiFePo4\n    48V112Ah(100A) c дисплеем, BMS смарт"
+      }
+    ],
+    "unmatchedXmlExamples": [
+      {
+        "id": "022871",
+        "name": "Трёхколёсный электровелосипед Eltreco Porter Fat 500",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "022872",
+        "name": "Трёхколёсный электровелосипед Eltreco Porter Fat 700",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "026169",
+        "name": "Электровелосипед Eltreco BAD DUAL NEW",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "026165",
+        "name": "Электровелосипед Eltreco BigCat Dual Next",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "026166",
+        "name": "Электровелосипед Eltreco BigCat Dual Next PRO",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "026162",
+        "name": "Электровелосипед Eltreco BigCat Next",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "026167",
+        "name": "Электровелосипед Eltreco CYBER",
+        "itemCount": 2,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "026168",
+        "name": "Электровелосипед Eltreco CYBER PRO",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "026160",
+        "name": "Электровелосипед Eltreco Flex",
+        "itemCount": 4,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "026172",
+        "name": "Электровелосипед Eltreco Flex 3.0",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      }
+    ],
+    "duplicateXmlGroupExamples": [
+      {
+        "id": "0000277",
+        "name": "Гольф-кар мини Gelbert Fact 60V 1200Вт",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "0000280",
+        "name": "Гольф-кар мини Gelbert Sirma 60V 1200Вт",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "0000283",
+        "name": "Гольф-кар мини Gelbert Venus 60V 1200Вт",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "024732",
+        "name": "Грузовой электрический трицикл Rutrike D5 1700 гидравлика (60V1200W)",
+        "itemCount": 5,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "025198",
+        "name": "Грузовой электрический трицикл Rutrike D5 КАБИНА гидравлика 1700 60V1200W",
+        "itemCount": 4,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "024761",
+        "name": "Грузовой электрический трицикл Rutrike Габарит 1700 60V1200W",
+        "itemCount": 3,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "024610",
+        "name": "Грузовой электрический трицикл Rutrike Эксперт ПРО 2000",
+        "itemCount": 2,
+        "colorPhotoUrlsCount": 0,
+        "extraMediaUrlsCount": 0
+      },
+      {
+        "id": "021494",
+        "name": "Грузовой электротрицикл Rutrike D4 1800 60V1200W",
+        "itemCount": 4,
+        "colorPhotoUrlsCount": 4,
+        "extraMediaUrlsCount": 5
+      },
+      {
+        "id": "023293",
+        "name": "Грузовой электротрицикл Rutrike D4 1800 60V1500W",
+        "itemCount": 5,
+        "colorPhotoUrlsCount": 5,
+        "extraMediaUrlsCount": 5
+      },
+      {
+        "id": "022761",
+        "name": "Грузовой электротрицикл Rutrike D4 NEXT 1800 60V1200W",
+        "itemCount": 6,
+        "colorPhotoUrlsCount": 6,
+        "extraMediaUrlsCount": 1
+      }
+    ]
+  },
+  "mediaReport": {
+    "totalOffers": 738,
+    "withResolvedMainImage": 117,
+    "withoutResolvedMainImage": 621,
+    "sourceCounts": {
+      "yml-picture": 117,
+      "xml-color-photo": 0,
+      "xml-extra-media-fallback": 0,
+      "none": 621
+    },
+    "offersWithXmlImageCandidates": 85,
+    "offersWithYmlPictureAndXmlImageCandidates": 85,
+    "offersWithEmptyYmlPictureAndXmlImageCandidates": 0,
+    "offersWithIgnoredMedia": 30,
+    "unresolvedExamples": [
+      {
+        "offerId": "023274",
+        "offerName": "Аккумуляторная батарея Rutrike 6-F-12 (12V12A/H C20)",
+        "mergeMatchType": "exact",
+        "xmlArticle": "023274",
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "023275",
+        "offerName": "Аккумуляторная батарея Rutrike 6-F-20 (12V20A/H C20)",
+        "mergeMatchType": "exact",
+        "xmlArticle": "023275",
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "023281",
+        "offerName": "Аккумуляторная батарея Rutrike 6-F-33 (12V33A/H C20)",
+        "mergeMatchType": "exact",
+        "xmlArticle": "023281",
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "023935",
+        "offerName": "Аккумуляторная батарея Rutrike 6-F-7 (12V7A/H C20)",
+        "mergeMatchType": "none",
+        "xmlArticle": null,
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": false
+      },
+      {
+        "offerId": "023938",
+        "offerName": "Аккумуляторная батарея Rutrike 6-F-7,5\n    (12V7,5A/H C20)",
+        "mergeMatchType": "exact",
+        "xmlArticle": "023938",
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "023273",
+        "offerName": "Аккумуляторная батарея Rutrike 6-F-9\n    (12V9A/H C20)",
+        "mergeMatchType": "exact",
+        "xmlArticle": "023273",
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "0000006",
+        "offerName": "Аккумуляторная батарея Gelbert 6-F-12 (12V12A/H C20)",
+        "mergeMatchType": "exact",
+        "xmlArticle": "0000006",
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "0000007",
+        "offerName": "Аккумуляторная батарея Gelbert 6-F-20\n    (12V20A/H C20)",
+        "mergeMatchType": "exact",
+        "xmlArticle": "0000007",
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "0000008",
+        "offerName": "Аккумуляторная батарея Gelbert 6-F-33\n    (12V33A/H C20)",
+        "mergeMatchType": "exact",
+        "xmlArticle": "0000008",
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "0000009",
+        "offerName": "Аккумуляторная батарея Gelbert 6-F-7\n    (12V7A/H C20)",
+        "mergeMatchType": "exact",
+        "xmlArticle": "0000009",
+        "mainImageSource": "none",
+        "mainImageUrl": null,
+        "ignoredUrls": [],
+        "hasXmlPair": true
+      }
+    ],
+    "ignoredMediaExamples": [
+      {
+        "offerId": "021494-1982",
+        "offerName": "Грузовой электротрицикл Rutrike D4\n    1800 60V1200W темно-серый-1982",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "021494",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/06a/d4_grey.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "021494-1980",
+        "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1200W Зеленый-1980",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "021494",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/1f1/d4green.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "021494-1981",
+        "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1200W Синий-1981",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "021494",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/9d2/d4blue.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "021494-1983",
+        "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1200W Черный-1983",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "021494",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/dbe/d4.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "023293-2493",
+        "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W Зеленый-2493",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "023293",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "023293-2494",
+        "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W Синий-2494",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "023293",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "023293-2884",
+        "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W Красный-2884",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "023293",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "023293-2496",
+        "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W Черный-2496",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "023293",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "023293-2495",
+        "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W темно-серый-2495",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "023293",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      },
+      {
+        "offerId": "021343-2900",
+        "offerName": "Грузовой электротрицикл Rutrike\n    Антей-У 1500 60V1200W темно-синий матовый-2900",
+        "mergeMatchType": "base-id",
+        "xmlArticle": "021343",
+        "mainImageSource": "yml-picture",
+        "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/66b/RuTrike_01.jpg",
+        "ignoredUrls": [
+          "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+        ],
+        "hasXmlPair": true
+      }
+    ]
+  },
+  "variantReport": {
+    "totalVariantOffers": 408,
+    "totalVariantGroups": 120,
+    "groupsWithXmlBaseMatch": 120,
+    "groupsWithoutXmlBaseMatch": 0,
+    "offersWithXmlBaseMatch": 408,
+    "offersWithoutXmlBaseMatch": 0,
+    "exampleGroups": [
+      {
+        "baseId": "0000277",
+        "offerIds": [
+          "0000277-2915",
+          "0000277-2916",
+          "0000277-2917"
+        ],
+        "hasXmlBaseMatch": true
+      },
+      {
+        "baseId": "0000280",
+        "offerIds": [
+          "0000280-2919",
+          "0000280-2921",
+          "0000280-2920"
+        ],
+        "hasXmlBaseMatch": true
+      },
+      {
+        "baseId": "0000283",
+        "offerIds": [
+          "0000283-2922",
+          "0000283-2923",
+          "0000283-2924"
+        ],
+        "hasXmlBaseMatch": true
+      },
+      {
+        "baseId": "024732",
+        "offerIds": [
+          "024732-2849",
+          "024732-2797",
+          "024732-2798",
+          "024732-2799",
+          "024732-2828"
+        ],
+        "hasXmlBaseMatch": true
+      },
+      {
+        "baseId": "025198",
+        "offerIds": [
+          "025198-2911",
+          "025198-2912",
+          "025198-2914",
+          "025198-2913",
+          "025198-2910"
+        ],
+        "hasXmlBaseMatch": true
+      },
+      {
+        "baseId": "024761",
+        "offerIds": [
+          "024761-2820",
+          "024761-2817",
+          "024761-2821"
+        ],
+        "hasXmlBaseMatch": true
+      },
+      {
+        "baseId": "024610",
+        "offerIds": [
+          "024610-2780",
+          "024610-3124"
+        ],
+        "hasXmlBaseMatch": true
+      },
+      {
+        "baseId": "024609",
+        "offerIds": [
+          "024609-2779"
+        ],
+        "hasXmlBaseMatch": true
+      },
+      {
+        "baseId": "021494",
+        "offerIds": [
+          "021494-1982",
+          "021494-1980",
+          "021494-1981",
+          "021494-1983"
+        ],
+        "hasXmlBaseMatch": true
+      },
+      {
+        "baseId": "023293",
+        "offerIds": [
+          "023293-2493",
+          "023293-2494",
+          "023293-2884",
+          "023293-2496",
+          "023293-2495"
+        ],
+        "hasXmlBaseMatch": true
+      }
+    ]
+  }
+}

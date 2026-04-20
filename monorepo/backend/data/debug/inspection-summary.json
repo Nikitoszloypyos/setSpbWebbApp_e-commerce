@@ -1,0 +1,17 @@
+{
+  "xml": {
+    "source": "xml",
+    "itemsCount": 632,
+    "itemsWithMainImage": 88,
+    "itemsWithExtraMedia": 88,
+    "itemsWithoutImages": 544
+  },
+  "yml": {
+    "source": "yml",
+    "itemsCount": 738,
+    "categoriesCount": 102,
+    "itemsWithMainImage": 117,
+    "itemsWithExtraMedia": 0,
+    "itemsWithoutImages": 621
+  }
+}

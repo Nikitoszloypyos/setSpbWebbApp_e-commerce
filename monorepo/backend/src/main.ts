@@ -41,6 +41,11 @@ const main = async (): Promise<void> => {
             withResolvedMainImage: inspectionReport.mediaReport.withResolvedMainImage,
             withoutResolvedMainImage: inspectionReport.mediaReport.withoutResolvedMainImage,
             sourceCounts: inspectionReport.mediaReport.sourceCounts,
+            offersWithXmlImageCandidates: inspectionReport.mediaReport.offersWithXmlImageCandidates,
+            offersWithYmlPictureAndXmlImageCandidates:
+              inspectionReport.mediaReport.offersWithYmlPictureAndXmlImageCandidates,
+            offersWithEmptyYmlPictureAndXmlImageCandidates:
+              inspectionReport.mediaReport.offersWithEmptyYmlPictureAndXmlImageCandidates,
             offersWithIgnoredMedia: inspectionReport.mediaReport.offersWithIgnoredMedia,
           },
           variantReport: inspectionReport.variantReport,

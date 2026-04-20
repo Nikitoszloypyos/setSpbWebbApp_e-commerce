@@ -1,0 +1,239 @@
+{
+  "totalOffers": 738,
+  "withResolvedMainImage": 117,
+  "withoutResolvedMainImage": 621,
+  "sourceCounts": {
+    "yml-picture": 117,
+    "xml-color-photo": 0,
+    "xml-extra-media-fallback": 0,
+    "none": 621
+  },
+  "offersWithXmlImageCandidates": 85,
+  "offersWithYmlPictureAndXmlImageCandidates": 85,
+  "offersWithEmptyYmlPictureAndXmlImageCandidates": 0,
+  "offersWithIgnoredMedia": 30,
+  "unresolvedExamples": [
+    {
+      "offerId": "023274",
+      "offerName": "Аккумуляторная батарея Rutrike 6-F-12 (12V12A/H C20)",
+      "mergeMatchType": "exact",
+      "xmlArticle": "023274",
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "023275",
+      "offerName": "Аккумуляторная батарея Rutrike 6-F-20 (12V20A/H C20)",
+      "mergeMatchType": "exact",
+      "xmlArticle": "023275",
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "023281",
+      "offerName": "Аккумуляторная батарея Rutrike 6-F-33 (12V33A/H C20)",
+      "mergeMatchType": "exact",
+      "xmlArticle": "023281",
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "023935",
+      "offerName": "Аккумуляторная батарея Rutrike 6-F-7 (12V7A/H C20)",
+      "mergeMatchType": "none",
+      "xmlArticle": null,
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": false
+    },
+    {
+      "offerId": "023938",
+      "offerName": "Аккумуляторная батарея Rutrike 6-F-7,5\n    (12V7,5A/H C20)",
+      "mergeMatchType": "exact",
+      "xmlArticle": "023938",
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "023273",
+      "offerName": "Аккумуляторная батарея Rutrike 6-F-9\n    (12V9A/H C20)",
+      "mergeMatchType": "exact",
+      "xmlArticle": "023273",
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "0000006",
+      "offerName": "Аккумуляторная батарея Gelbert 6-F-12 (12V12A/H C20)",
+      "mergeMatchType": "exact",
+      "xmlArticle": "0000006",
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "0000007",
+      "offerName": "Аккумуляторная батарея Gelbert 6-F-20\n    (12V20A/H C20)",
+      "mergeMatchType": "exact",
+      "xmlArticle": "0000007",
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "0000008",
+      "offerName": "Аккумуляторная батарея Gelbert 6-F-33\n    (12V33A/H C20)",
+      "mergeMatchType": "exact",
+      "xmlArticle": "0000008",
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "0000009",
+      "offerName": "Аккумуляторная батарея Gelbert 6-F-7\n    (12V7A/H C20)",
+      "mergeMatchType": "exact",
+      "xmlArticle": "0000009",
+      "mainImageSource": "none",
+      "mainImageUrl": null,
+      "ignoredUrls": [],
+      "hasXmlPair": true
+    }
+  ],
+  "ignoredMediaExamples": [
+    {
+      "offerId": "021494-1982",
+      "offerName": "Грузовой электротрицикл Rutrike D4\n    1800 60V1200W темно-серый-1982",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "021494",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/06a/d4_grey.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "021494-1980",
+      "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1200W Зеленый-1980",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "021494",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/1f1/d4green.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "021494-1981",
+      "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1200W Синий-1981",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "021494",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/9d2/d4blue.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "021494-1983",
+      "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1200W Черный-1983",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "021494",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/dbe/d4.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "023293-2493",
+      "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W Зеленый-2493",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "023293",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "023293-2494",
+      "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W Синий-2494",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "023293",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "023293-2884",
+      "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W Красный-2884",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "023293",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "023293-2496",
+      "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W Черный-2496",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "023293",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "023293-2495",
+      "offerName": "Грузовой электротрицикл Rutrike D4 1800 60V1500W темно-серый-2495",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "023293",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/804/d4.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    },
+    {
+      "offerId": "021343-2900",
+      "offerName": "Грузовой электротрицикл Rutrike\n    Антей-У 1500 60V1200W темно-синий матовый-2900",
+      "mergeMatchType": "base-id",
+      "xmlArticle": "021343",
+      "mainImageSource": "yml-picture",
+      "mainImageUrl": "http://fotobank.eltreco.ru/20_19-03-2019_files/iblock/66b/RuTrike_01.jpg",
+      "ignoredUrls": [
+        "http://fotobank.eltreco.ru/instructions/RuTrike_instruction.pdf"
+      ],
+      "hasXmlPair": true
+    }
+  ]
+}

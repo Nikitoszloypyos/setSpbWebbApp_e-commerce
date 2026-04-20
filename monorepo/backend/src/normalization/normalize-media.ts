@@ -1,9 +1,9 @@
-import type { MediaCandidate, ParsedXmlItem, ParsedYmlOffer } from '../shared/types.js';
+import type { MediaCandidate, OfferIdentity, ParsedXmlItemGroup, ParsedYmlOffer } from '../shared/types.js';
 import { uniqueStrings } from '../shared/utils.js';
 
 const IMAGE_EXTENSIONS = new Set(['.jpg', '.jpeg', '.png', '.webp', '.gif', '.bmp', '.svg']);
 
-const isImageUrl = (value: string): boolean => {
+export const isImageUrl = (value: string): boolean => {
   try {
     const url = new URL(value);
     const lowerPathname = url.pathname.toLowerCase();
@@ -22,11 +22,24 @@ const isImageUrl = (value: string): boolean => {
 
 export const normalizeMedia = (
   offer: ParsedYmlOffer,
-  xmlItem: ParsedXmlItem | null
+  xmlGroup: ParsedXmlItemGroup | null,
+  offerIdentity?: OfferIdentity
 ): MediaCandidate => {
   const ymlMain = offer.pictureUrl && isImageUrl(offer.pictureUrl) ? offer.pictureUrl : null;
-  const xmlMainCandidates = xmlItem?.colors.map((color) => color.photoUrl).filter(Boolean) as string[] | undefined;
-  const xmlExtraCandidates = xmlItem?.extraMediaUrls ?? [];
+  const matchingVariantColorPhotos =
+    offerIdentity?.variantId && xmlGroup
+      ? xmlGroup.colors
+          .filter((color) => color.article === offerIdentity.variantId)
+          .map((color) => color.photoUrl)
+          .filter(Boolean)
+      : [];
+  const otherColorPhotos =
+    xmlGroup?.colors
+      .filter((color) => color.article !== offerIdentity?.variantId)
+      .map((color) => color.photoUrl)
+      .filter(Boolean) ?? [];
+  const xmlMainCandidates = [...matchingVariantColorPhotos, ...otherColorPhotos] as string[];
+  const xmlExtraCandidates = xmlGroup?.extraMediaUrls ?? [];
 
   const validXmlMain = (xmlMainCandidates ?? []).find((value) => isImageUrl(value)) ?? null;
   const galleryCandidates = [...(xmlMainCandidates ?? []), ...xmlExtraCandidates];

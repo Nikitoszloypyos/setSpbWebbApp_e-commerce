@@ -6,6 +6,15 @@ export type MainImageSource =
   | 'xml-extra-media-fallback'
   | 'none';
 
+export type MergeMatchType = 'exact' | 'base-id' | 'none';
+
+export interface OfferIdentity {
+  offerId: string;
+  baseId: string;
+  variantId: string | null;
+  isVariant: boolean;
+}
+
 export interface ParsedXmlColor {
   article: string | null;
   colorName: string | null;
@@ -28,6 +37,16 @@ export interface ParsedXmlItem {
   extraMediaUrls: string[];
   properties: ParsedXmlProperty[];
   websiteUrl: string | null;
+}
+
+export interface ParsedXmlItemGroup {
+  article: string;
+  name: string;
+  items: ParsedXmlItem[];
+  colors: ParsedXmlColor[];
+  extraMediaUrls: string[];
+  properties: ParsedXmlProperty[];
+  websiteUrls: string[];
 }
 
 export interface ParsedYmlCategory {
@@ -61,7 +80,9 @@ export interface MediaCandidate {
 
 export interface MergeCandidate {
   offer: ParsedYmlOffer;
-  xmlItem: ParsedXmlItem | null;
+  offerIdentity: OfferIdentity;
+  xmlGroup: ParsedXmlItemGroup | null;
+  matchType: MergeMatchType;
 }
 
 export interface InspectionSummary {
@@ -75,22 +96,36 @@ export interface InspectionSummary {
 
 export interface MergeReportExample {
   id: string;
+  baseId?: string;
+  variantId?: string | null;
   name: string;
+  itemCount?: number;
+  colorPhotoUrlsCount?: number;
+  extraMediaUrlsCount?: number;
 }
 
 export interface MergeReport {
   totalOffers: number;
   totalXmlItems: number;
+  totalXmlGroups: number;
+  duplicateXmlGroups: number;
+  duplicateXmlItemEntries: number;
   exactMatches: number;
+  baseIdMatches: number;
+  totalMatchedOffers: number;
   unmatchedOffers: number;
   unmatchedXmlItems: number;
+  unmatchedXmlGroups: number;
   unmatchedOfferExamples: MergeReportExample[];
   unmatchedXmlExamples: MergeReportExample[];
+  duplicateXmlGroupExamples: MergeReportExample[];
 }
 
 export interface MediaReportExample {
   offerId: string;
   offerName: string;
+  mergeMatchType: MergeMatchType;
+  xmlArticle: string | null;
   mainImageSource: MainImageSource;
   mainImageUrl: string | null;
   ignoredUrls: string[];
@@ -102,6 +137,9 @@ export interface MediaReport {
   withResolvedMainImage: number;
   withoutResolvedMainImage: number;
   sourceCounts: Record<MainImageSource, number>;
+  offersWithXmlImageCandidates: number;
+  offersWithYmlPictureAndXmlImageCandidates: number;
+  offersWithEmptyYmlPictureAndXmlImageCandidates: number;
   offersWithIgnoredMedia: number;
   unresolvedExamples: MediaReportExample[];
   ignoredMediaExamples: MediaReportExample[];

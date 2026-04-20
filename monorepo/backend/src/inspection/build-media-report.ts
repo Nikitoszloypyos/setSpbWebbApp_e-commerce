@@ -1,8 +1,10 @@
 import { mergeOffers } from '../normalization/merge-offers.js';
-import { normalizeMedia } from '../normalization/normalize-media.js';
+import { isImageUrl, normalizeMedia } from '../normalization/normalize-media.js';
 import type { MainImageSource, MediaReport, MediaReportExample, ParsedXmlItem, ParsedYmlOffer } from '../shared/types.js';
 
 const LIMIT = 10;
+
+const isPresentString = (value: string | null): value is string => value !== null;
 
 const EMPTY_COUNTS: Record<MainImageSource, number> = {
   'yml-picture': 0,
@@ -21,9 +23,28 @@ export const buildMediaReport = (
   const sourceCounts = { ...EMPTY_COUNTS };
   let withResolvedMainImage = 0;
   let offersWithIgnoredMedia = 0;
+  let offersWithXmlImageCandidates = 0;
+  let offersWithYmlPictureAndXmlImageCandidates = 0;
+  let offersWithEmptyYmlPictureAndXmlImageCandidates = 0;
 
   for (const candidate of mergedOffers) {
-    const media = normalizeMedia(candidate.offer, candidate.xmlItem);
+    const media = normalizeMedia(candidate.offer, candidate.xmlGroup, candidate.offerIdentity);
+    const xmlImageCandidates = [
+      ...(candidate.xmlGroup?.colors.map((color) => color.photoUrl).filter(Boolean) ?? []),
+      ...(candidate.xmlGroup?.extraMediaUrls ?? []),
+    ].filter(isPresentString).filter((value) => isImageUrl(value));
+    const hasXmlImageCandidate = xmlImageCandidates.length > 0;
+
+    if (hasXmlImageCandidate) {
+      offersWithXmlImageCandidates += 1;
+
+      if (candidate.offer.pictureUrl) {
+        offersWithYmlPictureAndXmlImageCandidates += 1;
+      } else {
+        offersWithEmptyYmlPictureAndXmlImageCandidates += 1;
+      }
+    }
+
     sourceCounts[media.mainImageSource] += 1;
 
     if (media.mainImageSource !== 'none') {
@@ -37,10 +58,12 @@ export const buildMediaReport = (
         ignoredMediaExamples.push({
           offerId: candidate.offer.id,
           offerName: candidate.offer.name,
+          mergeMatchType: candidate.matchType,
+          xmlArticle: candidate.xmlGroup?.article ?? null,
           mainImageSource: media.mainImageSource,
           mainImageUrl: media.mainImageUrl,
           ignoredUrls: media.ignoredUrls,
-          hasXmlPair: candidate.xmlItem !== null,
+          hasXmlPair: candidate.xmlGroup !== null,
         });
       }
     }
@@ -49,10 +72,12 @@ export const buildMediaReport = (
       unresolvedExamples.push({
         offerId: candidate.offer.id,
         offerName: candidate.offer.name,
+        mergeMatchType: candidate.matchType,
+        xmlArticle: candidate.xmlGroup?.article ?? null,
         mainImageSource: media.mainImageSource,
         mainImageUrl: media.mainImageUrl,
         ignoredUrls: media.ignoredUrls,
-        hasXmlPair: candidate.xmlItem !== null,
+        hasXmlPair: candidate.xmlGroup !== null,
       });
     }
   }
@@ -62,6 +87,9 @@ export const buildMediaReport = (
     withResolvedMainImage,
     withoutResolvedMainImage: offers.length - withResolvedMainImage,
     sourceCounts,
+    offersWithXmlImageCandidates,
+    offersWithYmlPictureAndXmlImageCandidates,
+    offersWithEmptyYmlPictureAndXmlImageCandidates,
     offersWithIgnoredMedia,
     unresolvedExamples,
     ignoredMediaExamples,

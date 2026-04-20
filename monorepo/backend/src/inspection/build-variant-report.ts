@@ -1,4 +1,5 @@
 import type { ParsedXmlItem, ParsedYmlOffer, VariantGroupExample, VariantReport } from '../shared/types.js';
+import { getOfferIdentity } from '../normalization/offer-identity.js';
 
 const LIMIT = 10;
 
@@ -6,16 +7,6 @@ interface VariantGroup {
   baseId: string;
   offers: ParsedYmlOffer[];
 }
-
-const getVariantBaseId = (offerId: string): string | null => {
-  const separatorIndex = offerId.lastIndexOf('-');
-
-  if (separatorIndex <= 0 || separatorIndex === offerId.length - 1) {
-    return null;
-  }
-
-  return offerId.slice(0, separatorIndex);
-};
 
 export const buildVariantReport = (
   offers: ParsedYmlOffer[],
@@ -25,15 +16,15 @@ export const buildVariantReport = (
   const groupsMap = new Map<string, ParsedYmlOffer[]>();
 
   for (const offer of offers) {
-    const baseId = getVariantBaseId(offer.id);
+    const identity = getOfferIdentity(offer.id);
 
-    if (!baseId) {
+    if (!identity.isVariant) {
       continue;
     }
 
-    const currentGroup = groupsMap.get(baseId) ?? [];
+    const currentGroup = groupsMap.get(identity.baseId) ?? [];
     currentGroup.push(offer);
-    groupsMap.set(baseId, currentGroup);
+    groupsMap.set(identity.baseId, currentGroup);
   }
 
   const groups: VariantGroup[] = [...groupsMap.entries()].map(([baseId, groupedOffers]) => ({

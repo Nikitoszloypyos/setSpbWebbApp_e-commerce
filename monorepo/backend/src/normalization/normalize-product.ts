@@ -4,21 +4,21 @@ import { normalizeMedia } from './normalize-media.js';
 import { parseInteger, slugify } from '../shared/utils.js';
 
 const findProperty = (candidate: MergeCandidate, propertyName: string): string | null => {
-  const property = candidate.xmlItem?.properties.find((item) => item.name === propertyName);
+  const property = candidate.xmlGroup?.properties.find((item) => item.name === propertyName);
   return property?.value ?? null;
 };
 
 export const normalizeProduct = (candidate: MergeCandidate): Product => {
-  const media = normalizeMedia(candidate.offer, candidate.xmlItem);
+  const media = normalizeMedia(candidate.offer, candidate.xmlGroup, candidate.offerIdentity);
   const price = parseInteger(candidate.offer.priceText) ?? 0;
   const brand = findProperty(candidate, 'БРЕНД') ?? candidate.offer.vendor ?? '';
-  const name = candidate.offer.name || candidate.xmlItem?.name || candidate.offer.id;
+  const name = candidate.offer.name || candidate.xmlGroup?.name || candidate.offer.id;
   const urlSlug =
     candidate.offer.url?.split('/').filter(Boolean).pop()?.replace(/\.html$/i, '') ?? slugify(name);
 
   return {
     id: candidate.offer.id,
-    sku: candidate.xmlItem?.article ?? candidate.offer.id,
+    sku: candidate.matchType === 'exact' ? candidate.xmlGroup?.article ?? candidate.offer.id : candidate.offer.id,
     name,
     price,
     brand,
@@ -26,7 +26,7 @@ export const normalizeProduct = (candidate: MergeCandidate): Product => {
     description: '',
     mainImage: media.mainImageUrl ?? '',
     images: media.galleryUrls,
-    attributes: candidate.xmlItem?.properties ?? [],
+    attributes: candidate.xmlGroup?.properties ?? [],
     seo: {
       title: name,
       description: name,

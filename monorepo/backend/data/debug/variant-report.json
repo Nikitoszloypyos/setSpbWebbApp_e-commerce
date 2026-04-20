@@ -1,0 +1,104 @@
+{
+  "totalVariantOffers": 408,
+  "totalVariantGroups": 120,
+  "groupsWithXmlBaseMatch": 120,
+  "groupsWithoutXmlBaseMatch": 0,
+  "offersWithXmlBaseMatch": 408,
+  "offersWithoutXmlBaseMatch": 0,
+  "exampleGroups": [
+    {
+      "baseId": "0000277",
+      "offerIds": [
+        "0000277-2915",
+        "0000277-2916",
+        "0000277-2917"
+      ],
+      "hasXmlBaseMatch": true
+    },
+    {
+      "baseId": "0000280",
+      "offerIds": [
+        "0000280-2919",
+        "0000280-2921",
+        "0000280-2920"
+      ],
+      "hasXmlBaseMatch": true
+    },
+    {
+      "baseId": "0000283",
+      "offerIds": [
+        "0000283-2922",
+        "0000283-2923",
+        "0000283-2924"
+      ],
+      "hasXmlBaseMatch": true
+    },
+    {
+      "baseId": "024732",
+      "offerIds": [
+        "024732-2849",
+        "024732-2797",
+        "024732-2798",
+        "024732-2799",
+        "024732-2828"
+      ],
+      "hasXmlBaseMatch": true
+    },
+    {
+      "baseId": "025198",
+      "offerIds": [
+        "025198-2911",
+        "025198-2912",
+        "025198-2914",
+        "025198-2913",
+        "025198-2910"
+      ],
+      "hasXmlBaseMatch": true
+    },
+    {
+      "baseId": "024761",
+      "offerIds": [
+        "024761-2820",
+        "024761-2817",
+        "024761-2821"
+      ],
+      "hasXmlBaseMatch": true
+    },
+    {
+      "baseId": "024610",
+      "offerIds": [
+        "024610-2780",
+        "024610-3124"
+      ],
+      "hasXmlBaseMatch": true
+    },
+    {
+      "baseId": "024609",
+      "offerIds": [
+        "024609-2779"
+      ],
+      "hasXmlBaseMatch": true
+    },
+    {
+      "baseId": "021494",
+      "offerIds": [
+        "021494-1982",
+        "021494-1980",
+        "021494-1981",
+        "021494-1983"
+      ],
+      "hasXmlBaseMatch": true
+    },
+    {
+      "baseId": "023293",
+      "offerIds": [
+        "023293-2493",
+        "023293-2494",
+        "023293-2884",
+        "023293-2496",
+        "023293-2495"
+      ],
+      "hasXmlBaseMatch": true
+    }
+  ]
+}
