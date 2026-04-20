@@ -1,0 +1,54 @@
+{
+  "isFrontendReady": true,
+  "criticalErrors": [],
+  "warnings": [
+    "621 products do not have a resolved main image.",
+    "205 products do not have a brand.",
+    "738 products do not have a description.",
+    "8 products have zero or negative price."
+  ],
+  "productsCount": 738,
+  "categoriesCount": 102,
+  "productsWithoutImage": 621,
+  "productsWithoutBrand": 205,
+  "productsWithoutDescription": 738,
+  "productsWithZeroPrice": 8,
+  "productsWithUnknownCategory": 0,
+  "duplicateSlugGroups": 0,
+  "duplicateSlugExamples": [],
+  "unknownCategoryExamples": [],
+  "zeroPriceExamples": [
+    {
+      "id": "023982",
+      "name": "Аккумуляторная батарея Rutrike TNG6-7,5\n    (6V7,5A/H C20)"
+    },
+    {
+      "id": "021343-2900",
+      "name": "Грузовой электротрицикл Rutrike\n    Антей-У 1500 60V1200W темно-синий матовый-2900"
+    },
+    {
+      "id": "021343-2050",
+      "name": "Грузовой электротрицикл Rutrike Антей-У 1500 60V1200W dark\n    grey-2050"
+    },
+    {
+      "id": "021343-2051",
+      "name": "Грузовой электротрицикл Rutrike Антей-У 1500 60V1200W yellow-2051"
+    },
+    {
+      "id": "021343-2049",
+      "name": "Грузовой электротрицикл Rutrike Антей-У 1500 60V1200W army\n    green-2049"
+    },
+    {
+      "id": "021797-2029",
+      "name": "Грузовой электротрицикл Rutrike Титан\n    2000 ГИДРАВЛИКА 60V1500W matt blue -2029"
+    },
+    {
+      "id": "023965-3131",
+      "name": "Грузовой электротрицикл Rutrike Титан\n    NEXT 2000 60V1500W Черный-3131"
+    },
+    {
+      "id": "026354-3261",
+      "name": "Трицикл Rutrike Лич\n    Зеленый-3261"
+    }
+  ]
+}

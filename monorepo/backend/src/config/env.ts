@@ -5,6 +5,7 @@ export interface BackendEnv {
   xmlFeedPath: string | null;
   ymlFeedPath: string | null;
   snapshotOutPath: string;
+  frontendSnapshotOutPath: string | null;
   debugDirPath: string;
 }
 
@@ -28,6 +29,7 @@ export const getEnv = (): BackendEnv => {
       process.cwd(),
       process.env.SNAPSHOT_OUT_PATH?.trim() || 'data/snapshots/catalog-snapshot.json'
     ),
+    frontendSnapshotOutPath: resolveOptionalPath(process.env.FRONTEND_SNAPSHOT_OUT_PATH),
     debugDirPath: path.resolve(process.cwd(), process.env.DEBUG_DIR_PATH?.trim() || 'data/debug'),
   };
 };

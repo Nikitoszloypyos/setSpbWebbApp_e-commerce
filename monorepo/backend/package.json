@@ -6,6 +6,8 @@
   "scripts": {
     "inspect": "tsx src/main.ts",
     "dev": "tsx src/main.ts",
+    "catalog:build": "BACKEND_MODE=build XML_FEED_PATH=data/feed/opteltreco_feed_XML.formatted.xml YML_FEED_PATH=data/feed/opteltreco_feed_YML.formatted.yml tsx src/main.ts",
+    "catalog:export-frontend": "BACKEND_MODE=build XML_FEED_PATH=data/feed/opteltreco_feed_XML.formatted.xml YML_FEED_PATH=data/feed/opteltreco_feed_YML.formatted.yml FRONTEND_SNAPSHOT_OUT_PATH=../frontend/public/data/products.json tsx src/main.ts",
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },

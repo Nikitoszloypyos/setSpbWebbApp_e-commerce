@@ -1,13 +1,19 @@
 import fsExtra from 'fs-extra';
+import path from 'node:path';
 import { getEnv } from './config/env.js';
 import { buildCatalogSnapshot } from './application/build-catalog-snapshot.js';
 import { runFeedInspection } from './application/run-feed-inspection.js';
+import { validateCatalogSnapshot } from './application/validate-catalog-snapshot.js';
 import { loadXmlFeed } from './ingestion/load-xml-feed.js';
 import { loadYmlFeed } from './ingestion/load-yml-feed.js';
 import { parseXmlCatalog } from './parsing/parse-xml-catalog.js';
 import { parseYmlCatalog } from './parsing/parse-yml-catalog.js';
 
 const { ensureDir, outputJson } = fsExtra;
+
+const getSnapshotOutPaths = (primaryPath: string, frontendPath: string | null): string[] => {
+  return [...new Set([primaryPath, frontendPath].filter((value): value is string => Boolean(value)))];
+};
 
 const main = async (): Promise<void> => {
   const env = getEnv();
@@ -67,11 +73,27 @@ const main = async (): Promise<void> => {
     offers: ymlCatalog.offers,
     xmlItems,
   });
+  const validationReport = validateCatalogSnapshot(snapshot);
 
   await ensureDir(env.debugDirPath);
-  await outputJson(env.snapshotOutPath, snapshot, { spaces: 2 });
+  await outputJson(path.join(env.debugDirPath, 'snapshot-validation-report.json'), validationReport, {
+    spaces: 2,
+  });
 
-  console.log(`Catalog snapshot written to ${env.snapshotOutPath}`);
+  if (!validationReport.isFrontendReady) {
+    throw new Error(
+      `Catalog snapshot has critical validation errors:\n${validationReport.criticalErrors.join('\n')}`
+    );
+  }
+
+  const snapshotOutPaths = getSnapshotOutPaths(env.snapshotOutPath, env.frontendSnapshotOutPath);
+
+  for (const snapshotOutPath of snapshotOutPaths) {
+    await outputJson(snapshotOutPath, snapshot, { spaces: 2 });
+  }
+
+  console.log(`Catalog snapshot written to ${snapshotOutPaths.join(', ')}`);
+  console.log(JSON.stringify({ snapshotValidation: validationReport }, null, 2));
 };
 
 main().catch((error: unknown) => {

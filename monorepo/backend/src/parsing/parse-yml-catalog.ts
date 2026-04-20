@@ -40,6 +40,8 @@ interface YmlCatalogRoot {
 const parser = new XMLParser({
   ignoreAttributes: false,
   attributeNamePrefix: '',
+  parseAttributeValue: false,
+  parseTagValue: false,
   trimValues: true,
   isArray: (tagName) => tagName === 'category' || tagName === 'offer',
 });
